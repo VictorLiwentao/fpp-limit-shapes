@@ -4,6 +4,8 @@
 
 [Paper (18 pages)](fpp-shapes.pdf) · [Main theorem in Lean](ProofAtlas/FPP/Occurrence.lean#L37) · [Paper-to-Lean guide](docs/326.md) · [LaTeX](fpp-shapes.tex) · [BibTeX](citation.bib)
 
+[![Palomar registration](https://data.palomar-registry.org/badges/PALOMAR-2026-12-22-000192.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000192) · [8 named theorems in v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000192&version=1) · [Source `7d0aec2`](https://github.com/VictorLiwentao/fpp-limit-shapes/tree/7d0aec23c5ac20d7b8aaa4b8565d68dd92866f22) · Statement dependencies: Mathlib only
+
 Give every edge of the square lattice an independent travel time drawn from the same distribution. As the reachable region grows, its rescaled boundary approaches a deterministic shape. [Auffinger, Damron and Hanson, question (2.12)](https://arxiv.org/pdf/1511.03262v2#page=21) ask which shapes can occur.
 
 **The radial criterion.** A compact convex set $K$ occurs as an almost sure limit shape exactly when the origin lies in its interior and its radial test values stay bounded. Each test uses finitely many reciprocal radii. Its coefficients can be generated before $K$ is known.
